@@ -1,4 +1,4 @@
-## Conferences
+## CONFERENCES
 
 * [Startup Grind SF](https://www.startupgrind.com/conference/)
 February 21-22
@@ -45,7 +45,7 @@ November 6-9
 Lisbon Portugal
 
 
-##Resources
+## RESOURCES
 
 The following are just a handful of blog and news sites. I have my own personalized go to stories, categories or groups that are too long to list individually. I follow coding languages with frameworks, add-ons, and insights; innovative tech news & newsmakers; cultural advocates in tech and in life; purpose-driven startups; my career mentors; and other mentors in my immediate social network. 
 
